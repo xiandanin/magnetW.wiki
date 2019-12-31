@@ -1,3 +1,5 @@
+# 安装
+
 请检查下载后的MD5是否一致
 
 ## <img src="https://magnetw.app/images/windows.svg" height="20"></img> Windows 
