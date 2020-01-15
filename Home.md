@@ -1,19 +1,18 @@
 # 安装
-
 请检查下载后的MD5是否一致
 
 ## <img src="https://magnetw.app/images/windows.svg" height="20"></img> Windows 
-* [magnetw-3.1.0-win.exe](https://github.com/xiandanin/magnetW/releases/download/3.1.0/magnetw-3.1.0-win.exe)（MD5: 6dc86ee77c574e77ed16fafb59ccaebd）
-* [magnetw-3.1.0-win.zip](https://github.com/xiandanin/magnetW/releases/download/3.1.0/magnetw-3.1.0-win.zip)（MD5: 01aa3e9f39d20c43bbf72ce3ab2202e1）
+* [magnetw-3.1.1-win.exe](https://dl.magnetw.app/magnetw-3.1.1-win.exe)（MD5: 5f0b2c5949ae67ce199e33b96e8d8f1d）
+* [magnetw-3.1.1-win.zip](https://dl.magnetw.app/magnetw-3.1.1-win.zip)（MD5: 3e45e9d985c782c3e99dbbc725215612）
 
 ```
-certutil -hashfile magnetw-3.1.0-win.exe MD5 
+certutil -hashfile magnetw-3.1.1-win.exe MD5 
 ```
 
 ## <img src="https://magnetw.app/images/macos.svg" height="20"></img> macOS 
-* [magnetw-3.1.0-mac.dmg](https://github.com/xiandanin/magnetW/releases/download/3.1.0/magnetw-3.1.0-mac.dmg)（MD5: 0e60827e34512bb4d12370bccac5bde0）
-* [magnetw-3.1.0-mac.zip](https://github.com/xiandanin/magnetW/releases/download/3.1.0/magnetw-3.1.0-mac.zip)（MD5: 3190d8e7496b07917bb9b2bac0114c60）
+* [magnetw-3.1.1-mac.dmg](https://dl.magnetw.app/magnetw-3.1.1-mac.dmg)（MD5: 736a9ccb82c66b4f65d4a60a85be6af1）
 
 ```
-md5 magnetw-3.1.0-mac.zip
+md5 magnetw-3.1.1-mac.zip
 ```
+
